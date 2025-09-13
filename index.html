@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bannappa N - Modern Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1e293b; /* Dark Slate */
+            color: #e2e8f0; /* Light Gray Text */
+        }
+        /* Custom scrollbar for a modern feel */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: #818cf8; /* Vibrant Indigo Accent */
+            border-radius: 10px;
+            border: 3px solid #1e293b;
+        }
+        .text-accent { color: #818cf8; }
+        .bg-accent { background-color: #818cf8; }
+        .border-accent { border-color: #818cf8; }
+        .bg-card { background-color: #334155; } /* Lighter Slate for cards */
+
+        /* Glassmorphism effect for the header */
+        .glass-header {
+            background-color: rgba(30, 41, 59, 0.85);
+            backdrop-filter: blur(10px);
+        }
+        /* Styling for animated sections */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Custom focus ring for accessibility */
+        .focus-ring:focus {
+            outline: 2px solid #818cf8;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+
+<body class="text-gray-300">
+
+    <!-- Header & Navigation -->
+    <header class="glass-header sticky top-0 z-40">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-accent focus-ring rounded">Bannappa N</a>
+            <div class="hidden md:flex items-center space-x-8 text-sm">
+                <a href="#about" class="hover:text-accent transition-colors duration-300 focus-ring rounded">About</a>
+                <a href="#skills" class="hover:text-accent transition-colors duration-300 focus-ring rounded">Skills</a>
+                <a href="#projects" class="hover:text-accent transition-colors duration-300 focus-ring rounded">Projects</a>
+                <a href="#experience" class="hover:text-accent transition-colors duration-300 focus-ring rounded">Experience</a>
+                <a href="#education" class="hover:text-accent transition-colors duration-300 focus-ring rounded">Education</a>
+                <a href="#contact" class="hover:text-accent transition-colors duration-300 focus-ring rounded">Contact</a>
+                <a href="229_Bannappa.pdf" target="_blank" class="border border-accent text-accent px-4 py-2 rounded-md text-sm font-medium hover:bg-accent/10 transition-colors duration-300 focus-ring">Resume</a>
+            </div>
+             <button id="mobile-menu-button" class="md:hidden text-accent focus:outline-none focus-ring rounded">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2">
+            <a href="#about" class="block py-2 text-center hover:text-accent transition-colors">About</a>
+            <a href="#skills" class="block py-2 text-center hover:text-accent transition-colors">Skills</a>
+            <a href="#projects" class="block py-2 text-center hover:text-accent transition-colors">Projects</a>
+            <a href="#experience" class="block py-2 text-center hover:text-accent transition-colors">Experience</a>
+            <a href="#education" class="block py-2 text-center hover:text-accent transition-colors">Education</a>
+            <a href="#contact" class="block py-2 text-center hover:text-accent transition-colors">Contact</a>
+            <a href="229_Bannappa.pdf" target="_blank" class="block py-2 text-center hover:text-accent transition-colors">Resume</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 md:px-24 py-12">
+
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex items-center">
+            <div class="w-full">
+                 <p class="text-accent text-lg mb-2">Hi, my name is</p>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-gray-100 mb-4">Bannappa N.</h1>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-400 mb-8">Aspiring Developer & Computer Application Student</h2>
+                <p class="max-w-xl text-lg text-gray-400 mb-8">I'm a passionate Computer Applications student specializing in software development and problem-solving. Currently focused on applying my skills in Machine Learning and exploring innovative technologies.</p>
+                <a href="#projects" class="inline-block bg-transparent border-2 border-accent text-accent font-semibold px-8 py-3 rounded-lg hover:bg-accent/10 transition-colors duration-300 focus-ring">
+                    Check out my projects!
+                </a>
+                <a href="229_Bannappa.pdf" target="_blank" class="ml-4 inline-block bg-transparent border-2 border-accent text-accent font-semibold px-8 py-3 rounded-lg hover:bg-accent/10 transition-colors duration-300 focus-ring">
+                    View My Resume
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-24 fade-in-section">
+            <h2 class="text-3xl font-bold text-gray-100 mb-12"><span class="text-accent">01.</span> About Me</h2>
+            <div class="max-w-4xl text-lg leading-relaxed space-y-4">
+                <p>
+                    I am a Computer Application student with a strong passion for problem-solving and a keen interest in innovative technologies. My journey in tech is driven by a desire to build things that are both useful and intuitive.
+                </p>
+                <p>
+                    As an active NCC cadet, I've developed strong leadership skills and a commitment to teamwork, which I apply to collaborative projects. I am always eager to enhance my technical knowledge and explore new opportunities in the ever-evolving tech landscape. My goal is to leverage my skills in a challenging environment to build high-quality software solutions.
+                </p>
+            </div>
+        </section>
+        
+        <!-- Skills Section -->
+        <section id="skills" class="py-24 fade-in-section">
+            <h2 class="text-3xl font-bold text-gray-100 mb-12"><span class="text-accent">02.</span> Skills</h2>
+            <div class="max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-card p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-gray-100 mb-4">Programming Languages</h3>
+                    <ul class="flex flex-wrap gap-2">
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-sm">Java</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-sm">Python</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-sm">PL/SQL</li>
+                    </ul>
+                </div>
+                <div class="bg-card p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-gray-100 mb-4">Core Areas</h3>
+                     <ul class="flex flex-wrap gap-2">
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-sm">Data Structures & Algorithms</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-sm">Problem-Solving</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-sm">Machine Learning</li>
+                    </ul>
+                </div>
+                 <div class="bg-card p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-gray-100 mb-4">Database & Tools</h3>
+                     <ul class="flex flex-wrap gap-2">
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-sm">MySQL</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-sm">VS Code</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-sm">Jupyter Notebook</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24 fade-in-section">
+            <h2 class="text-3xl font-bold text-gray-100 mb-12"><span class="text-accent">03.</span> Things I've Built</h2>
+            <div class="space-y-20">
+                <!-- Project 1 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="relative">
+                        <a href="https://github.com/Bannappa02/Stock_price_prediction_app" target="_blank" class="block group"><div class="absolute inset-0 bg-accent/20 group-hover:bg-accent/30 transition-colors duration-300 rounded-lg transform -translate-x-4 -translate-y-4"></div>
+                        <img class="relative rounded-lg shadow-lg" src="https://placehold.co/600x400/334155/818cf8?text=Stock+Predictor" alt="Stock Price Prediction App"></a>
+                    </div>
+                    <div>
+                        <p class="text-accent text-sm">Featured Project</p>
+                        <h3 class="text-2xl font-bold text-gray-100 mb-3">Stock Price Prediction Web App</h3>
+                        <div class="bg-card p-6 rounded-lg shadow-inner">
+                            <p class="mb-4 text-gray-400">An interactive Streamlit app to predict stock prices using ML models trained on real-time data. Includes charts, tables, and an investment simulator.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-x-4 gap-y-2 mt-4 text-sm text-gray-400 mb-4">
+                            <span>Python</span><span>Streamlit</span><span>Pandas</span><span>Scikit-learn</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                           <a href="https://github.com/Bannappa02/Stock_price_prediction_app" target="_blank" class="text-accent hover:underline">View Code &rarr;</a>
+                           <a href="https://stockpricepredictionapp-lqujgk7bz4gwgzvynpzqz5.streamlit.app/" target="_blank" class="text-accent hover:underline">Live Demo &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="md:order-2 relative">
+                         <a href="https://github.com/Bannappa02/library-management-system" target="_blank" class="block group"><div class="absolute inset-0 bg-accent/20 group-hover:bg-accent/30 transition-colors duration-300 rounded-lg transform translate-x-4 -translate-y-4"></div>
+                        <img class="relative rounded-lg shadow-lg" src="https://placehold.co/600x400/334155/818cf8?text=Library+System" alt="Library Management System"></a>
+                    </div>
+                    <div class="md:order-1 md:text-right">
+                        <p class="text-accent text-sm">University Project</p>
+                        <h3 class="text-2xl font-bold text-gray-100 mb-3">Library Management System</h3>
+                        <div class="bg-card p-6 rounded-lg shadow-inner">
+                            <p class="mb-4 text-gray-400">A robust desktop application built with Java and Swing for managing book inventory, tracking loans, and handling member data with a MySQL backend.</p>
+                        </div>
+                         <div class="flex flex-wrap justify-end gap-x-4 gap-y-2 mt-4 text-sm text-gray-400 mb-4">
+                            <span>Java</span><span>Swing UI</span><span>MySQL</span><span>JDBC</span>
+                        </div>
+                         <div class="flex items-center justify-end gap-4">
+                           <a href="https://github.com/your-username/library-management-system" target="_blank" class="text-accent hover:underline">&larr; View Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-24 fade-in-section">
+            <h2 class="text-3xl font-bold text-gray-100 mb-12"><span class="text-accent">04.</span> Relevant Experience</h2>
+            <div class="max-w-3xl mx-auto bg-card rounded-lg p-8 shadow-lg">
+                <h3 class="text-xl font-bold text-gray-100">Leadership Role - NCC Cadet</h3>
+                <p class="text-sm text-accent mb-4">2020 - 2023</p>
+                <ul class="list-disc list-inside space-y-2 text-gray-400">
+                    <li>Applied disciplined execution and teamwork in various high-pressure training programs and camps.</li>
+                    <li>Coordinated community service initiatives, demonstrating project management and organizational skills.</li>
+                    <li>Mentored and guided junior cadets, honing communication and leadership abilities.</li>
+                </ul>
+            </div>
+        </section>
+
+
+        <!-- Education & Certifications -->
+        <section id="education" class="py-24 fade-in-section">
+            <h2 class="text-3xl font-bold text-center text-gray-100 mb-12"><span class="text-accent">05.</span> Education & Certs</h2>
+            <!-- Timeline Layout -->
+            <div class="max-w-3xl mx-auto space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-gray-600 before:to-transparent">
+                <!-- Education Item 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-accent bg-card text-accent shrink-0">M</div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-card p-4 rounded-lg shadow-lg">
+                        <p class="font-bold text-lg text-gray-100">PES University</p>
+                        <time class="text-sm text-gray-400">2024 - 2026</time>
+                        <p>Master's Of Computer Applications</p>
+                    </div>
+                </div>
+                <!-- Certification Item -->
+                 <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-accent bg-card text-accent shrink-0">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    </div>
+                     <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-card p-4 rounded-lg shadow-lg">
+                        <p class="font-bold text-lg text-gray-100">Advanced Diploma in AI & ML</p>
+                        <time class="text-sm text-gray-400">2022 - 2023</time>
+                        <p>RV Skills/SSMRV - Grade A</p>
+                    </div>
+                </div>
+                <!-- Education Item 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-accent bg-card text-accent shrink-0">B</div>
+                     <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-card p-4 rounded-lg shadow-lg">
+                        <p class="font-bold text-lg text-gray-100">SSMRV Degree College</p>
+                        <time class="text-sm text-gray-400">2020 - 2023</time>
+                        <p>Bachelor's Of Computer Applications</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 fade-in-section text-center">
+            <h2 class="text-3xl font-bold text-gray-100 mb-4"><span class="text-accent">06.</span> What's Next?</h2>
+            <h3 class="text-4xl font-bold text-gray-200 mb-4">Get In Touch</h3>
+            <p class="max-w-xl mx-auto mb-8 text-gray-400">
+                I'm currently seeking new opportunities and my inbox is always open. Whether you have a question, a project proposal, or just want to say hi, I'll do my best to get back to you!
+            </p>
+            <a href="mailto:bannappa.ny00@gmail.com" class="inline-block bg-transparent border-2 border-accent text-accent font-semibold px-8 py-4 rounded-lg hover:bg-accent/10 transition-colors duration-300 focus-ring">
+                Say Hello
+            </a>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="fade-in-section">
+        <div class="container mx-auto px-6 py-10 text-center">
+            <div class="flex justify-center gap-8 mb-8">
+                <a href="https://github.com/Bannappa02" target="_blank" class="flex items-center gap-2 text-gray-400 hover:text-accent transform hover:-translate-y-1 transition-all" title="GitHub">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    <span>GitHub</span>
+                </a>
+                <a href="http://www.linkedin.com/in/bannappa-n-699248259" target="_blank" class="flex items-center gap-2 text-gray-400 hover:text-accent transform hover:-translate-y-1 transition-all" title="LinkedIn">
+                   <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                   <span>LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        // Animate sections on scroll
+        const sections = document.querySelectorAll('.fade-in-section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        sections.forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
+
